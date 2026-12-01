@@ -1,0 +1,8 @@
+&defaultUnit=Metric&
+&defaultDegrees=C&
+&defaultWorkmode=P&
+&defaultSpeedmode=Lo&
+&defaultPhonenumber=0123456789&
+&defaultRegion=UK&
+&defaultPassWord=111111&
+&
